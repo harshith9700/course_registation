@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnSphere | Online Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">L</span> Learn<span>Sphere</span></a>
+  <nav><a href="#courses">Explore courses</a><a href="#how">How it works</a></nav>
+  <div class="nav-actions"><span id="welcome" class="welcome"></span><button id="accountBtn" class="btn btn-outline">Sign in</button></div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">LEARN SOMETHING THAT MOVES YOU</span>
+      <h1>Your next skill<br>starts <em>right here.</em></h1>
+      <p>Expert-led courses, practical projects, and a learning experience built around your goals.</p>
+      <a class="btn btn-primary" href="#courses">Browse courses <span>→</span></a>
+      <div class="hero-proof"><div class="avatars"><b>J</b><b>M</b><b>A</b></div><span><strong>10,000+</strong> learners growing every day</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-card main-card"><div class="play">▶</div><div class="mini-label">YOUR LEARNING JOURNEY</div><h3>Make progress<br>every day.</h3><div class="progress"><i></i></div><small>Course progress <b>72%</b></small></div>
+      <div class="float-card float-top">✦ <span>Learn at your pace</span></div>
+      <div class="float-card float-bottom"><span class="check">✓</span><span>New skills. New opportunities.</span></div>
+    </div>
+  </section>
+
+  <section class="stats"><div><strong>50+</strong><span>Curated courses</span></div><div><strong>20+</strong><span>Expert instructors</span></div><div><strong>95%</strong><span>Learner satisfaction</span></div><div><strong>24/7</strong><span>Learning access</span></div></section>
+
+  <section id="courses" class="section">
+    <div class="section-heading"><div><span class="eyebrow">FIND YOUR NEXT COURSE</span><h2>Explore popular courses</h2><p>Build real-world skills with courses designed for doing.</p></div>
+      <div class="filters"><input id="searchInput" type="search" placeholder="Search courses..."><select id="categoryFilter"><option value="all">All categories</option><option>Development</option><option>Data</option><option>Design</option><option>Business</option></select></div>
+    </div>
+    <div id="courseGrid" class="course-grid"></div>
+  </section>
+
+  <section id="how" class="how-section"><span class="eyebrow">SIMPLE BY DESIGN</span><h2>Three steps to a new skill.</h2><div class="steps"><article><span>01</span><h3>Create your account</h3><p>Sign up in seconds and keep your learning progress in one place.</p></article><article><span>02</span><h3>Choose & enrol</h3><p>Find a course that fits your goals and complete the registration payment.</p></article><article><span>03</span><h3>Start learning</h3><p>Unlock your course materials and learn whenever it works for you.</p></article></div></section>
+</main>
+
+<footer><a class="brand" href="#"><span class="brand-mark">L</span> Learn<span>Sphere</span></a><p>Keep curious. Keep growing.</p><small>© 2026 LearnSphere. Demo learning platform.</small></footer>
+
+<div id="modalBackdrop" class="modal-backdrop hidden">
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button id="closeModal" class="close" aria-label="Close">×</button>
+    <div id="modalContent"></div>
+  </section>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
